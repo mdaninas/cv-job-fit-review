@@ -1,0 +1,29 @@
+Junior Data Analyst - CareerFit Labs
+
+We are looking for a Junior Data Analyst who can help turn product and hiring data into clear insights for non-technical stakeholders.
+
+Responsibilities:
+- Clean, transform, and analyze datasets using Python, Pandas, and SQL.
+- Build dashboards and simple visual reports using Power BI or Tableau.
+- Create reusable data analysis notebooks and explain assumptions clearly.
+- Work with product and operations teams to define metrics and summarize findings.
+- Communicate insights through concise written reports and presentations.
+
+Required skills:
+- Python
+- Pandas
+- SQL
+- Data Analysis
+- Data Visualization
+- Excel
+- Communication
+- Problem Solving
+- Git
+
+Nice to have:
+- Power BI
+- Tableau
+- PostgreSQL
+- Machine Learning
+- REST API
+

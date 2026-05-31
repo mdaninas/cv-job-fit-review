@@ -403,5 +403,185 @@ SKILL_CATALOG = {
             "Prepare one STAR story about ownership and team impact.",
         ],
     },
+    "Java": {
+        "aliases": ["java"],
+        "category": "Programming",
+        "learning": [
+            "Review OOP fundamentals, collections, and exception handling.",
+            "Build a small console or REST service with clean structure.",
+            "Add unit tests for the core logic.",
+        ],
+    },
+    "C++": {
+        "aliases": ["c++", "cpp"],
+        "category": "Programming",
+        "learning": [
+            "Review memory management, references, and the standard library.",
+            "Implement a small data-structure or algorithm project.",
+            "Profile and document one performance improvement.",
+        ],
+    },
+    "C#": {
+        "aliases": ["c#", "csharp", "c sharp", ".net", "dotnet"],
+        "category": "Programming",
+        "learning": [
+            "Review C# types, LINQ, and async patterns.",
+            "Build a small .NET API or console app.",
+            "Add tests and clear error handling.",
+        ],
+    },
+    "Go": {
+        "aliases": ["golang", "go lang"],
+        "category": "Programming",
+        "learning": [
+            "Review goroutines, channels, structs, and interfaces.",
+            "Build a small HTTP service with the standard library.",
+            "Add table-driven tests for the handlers.",
+        ],
+    },
+    "Ruby": {
+        "aliases": ["ruby", "ruby on rails", "rails"],
+        "category": "Programming",
+        "learning": [
+            "Review Ruby syntax, blocks, and common idioms.",
+            "Build a small CRUD app or script.",
+            "Add tests with RSpec or Minitest.",
+        ],
+    },
+    "PHP": {
+        "aliases": ["php", "laravel"],
+        "category": "Programming",
+        "learning": [
+            "Review modern PHP syntax, composer, and request handling.",
+            "Build a small API or page with input validation.",
+            "Add a couple of tests and document setup.",
+        ],
+    },
+    "Kotlin": {
+        "aliases": ["kotlin"],
+        "category": "Programming",
+        "learning": [
+            "Review null safety, data classes, and coroutines.",
+            "Build a small Android screen or backend endpoint.",
+            "Add tests for the main logic.",
+        ],
+    },
+    "Swift": {
+        "aliases": ["swift", "swiftui"],
+        "category": "Programming",
+        "learning": [
+            "Review optionals, structs, protocols, and SwiftUI views.",
+            "Build a small single-screen app.",
+            "Document the state and data flow.",
+        ],
+    },
+    "Kubernetes": {
+        "aliases": ["kubernetes", "k8s"],
+        "category": "DevOps",
+        "learning": [
+            "Review pods, deployments, services, and config maps.",
+            "Deploy one containerized app to a local cluster (kind/minikube).",
+            "Document the manifests and rollout steps.",
+        ],
+    },
+    "Redis": {
+        "aliases": ["redis"],
+        "category": "Database",
+        "learning": [
+            "Review key-value patterns, expiry, and common data types.",
+            "Add caching to one endpoint and measure the difference.",
+            "Document cache invalidation choices.",
+        ],
+    },
+    "Apache Spark": {
+        "aliases": ["spark", "apache spark", "pyspark"],
+        "category": "Data",
+        "learning": [
+            "Review RDDs, DataFrames, and lazy evaluation.",
+            "Process one larger-than-memory dataset locally.",
+            "Explain one transformation vs action distinction in notes.",
+        ],
+    },
+    "Apache Airflow": {
+        "aliases": ["airflow", "apache airflow"],
+        "category": "Data",
+        "learning": [
+            "Review DAGs, operators, scheduling, and dependencies.",
+            "Build a small two-task pipeline that runs on a schedule.",
+            "Document retries and failure handling.",
+        ],
+    },
+    "Kafka": {
+        "aliases": ["kafka", "apache kafka"],
+        "category": "Data",
+        "learning": [
+            "Review topics, partitions, producers, and consumers.",
+            "Build a small produce/consume demo locally.",
+            "Explain delivery guarantees in a short note.",
+        ],
+    },
+    "Jupyter": {
+        "aliases": ["jupyter", "jupyter notebook"],
+        "category": "Data",
+        "learning": [
+            "Practice clean, well-documented notebook structure.",
+            "Turn one analysis into a readable, reproducible notebook.",
+            "Export results and a short summary for stakeholders.",
+        ],
+    },
+    "Matplotlib": {
+        "aliases": ["matplotlib"],
+        "category": "Data",
+        "learning": [
+            "Review figures, axes, labels, and styling.",
+            "Recreate two charts with clear annotations.",
+            "Build a small reusable plotting helper.",
+        ],
+    },
+    "Seaborn": {
+        "aliases": ["seaborn"],
+        "category": "Data",
+        "learning": [
+            "Review statistical plot types and themes.",
+            "Visualize distributions and relationships in one dataset.",
+            "Pair each chart with a one-line insight.",
+        ],
+    },
+    "Statistics": {
+        "aliases": ["statistics", "statistical analysis", "statistik", "hypothesis testing"],
+        "category": "Data",
+        "learning": [
+            "Review descriptive stats, distributions, and significance.",
+            "Run one hypothesis test end to end on real data.",
+            "Write up assumptions and caveats clearly.",
+        ],
+    },
+    "A/B Testing": {
+        "aliases": ["a/b testing", "ab testing", "a b testing", "split testing"],
+        "category": "Data",
+        "learning": [
+            "Review experiment design, sample size, and metrics.",
+            "Analyze one experiment dataset and state the result.",
+            "Document pitfalls like peeking and multiple comparisons.",
+        ],
+    },
+    "Agile": {
+        "aliases": ["agile", "scrum", "kanban"],
+        "category": "Methodology",
+        "learning": [
+            "Review iterations, backlogs, and review/retro ceremonies.",
+            "Run one small project with a visible board and short cycles.",
+            "Reflect on one improvement after a sprint or cycle.",
+        ],
+    },
+    "Jira": {
+        "aliases": ["jira"],
+        "category": "Tools",
+        "learning": [
+            "Practice issues, boards, sprints, and basic workflows.",
+            "Track a small project from backlog to done.",
+            "Use clear, consistent ticket descriptions.",
+        ],
+    },
 }
 

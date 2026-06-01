@@ -1,10 +1,19 @@
+import os
+
 MAX_UPLOAD_SIZE_BYTES = 5 * 1024 * 1024
 MASKED_PREVIEW_LIMIT = 3500
 
+# CORS origins. Localhost is always allowed for local dev. Production origins
+# (e.g. your Vercel URL) are supplied via the ALLOWED_ORIGINS env var on the host,
+# comma-separated and WITHOUT a trailing slash. Example:
+#   ALLOWED_ORIGINS=https://careerfit.vercel.app,https://www.mydomain.com
 ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
 ]
+
+_extra_origins = os.environ.get("ALLOWED_ORIGINS", "")
+ALLOWED_ORIGINS += [origin.strip() for origin in _extra_origins.split(",") if origin.strip()]
 
 SKILL_CATALOG = {
     "Python": {

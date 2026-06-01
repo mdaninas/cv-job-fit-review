@@ -1,0 +1,23 @@
+Fullstack Developer - Gawai Studio
+
+We are looking for a Fullstack Developer who is comfortable across both frontend and backend.
+
+Responsibilities:
+- Build user interfaces with React and TypeScript.
+- Develop backend services with Node.js and Express.
+- Work with PostgreSQL databases and design REST APIs.
+- Containerize apps with Docker.
+- Collaborate using Git and code review.
+
+Required skills:
+- React
+- TypeScript
+- JavaScript
+- HTML
+- CSS
+- Node.js
+- Express
+- PostgreSQL
+- REST API
+- Docker
+- Git

@@ -8,12 +8,15 @@ function DownloadIcon() {
   );
 }
 
-function ReportDownload({ reportMarkdown, filename }) {
+export default function ReportDownload({ reportMarkdown, filename }) {
   function handleDownload() {
     const blob = new Blob([reportMarkdown], { type: "text/markdown;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
-    const safeName = filename.replace(/\.pdf$/i, "").replace(/[^a-z0-9-_]+/gi, "-").toLowerCase();
+    const safeName = filename
+      .replace(/\.pdf$/i, "")
+      .replace(/[^a-z0-9-_]+/gi, "-")
+      .toLowerCase();
 
     link.href = url;
     link.download = `${safeName || "careerfit"}-report.md`;
@@ -24,18 +27,12 @@ function ReportDownload({ reportMarkdown, filename }) {
   }
 
   return (
-    <section className="download-panel">
-      <div>
-        <p className="section-kicker">Laporan</p>
-        <h2>Unduh hasil</h2>
-        <p>Ringkasan review CV.</p>
-      </div>
-      <button type="button" className="secondary-button" onClick={handleDownload}>
+    <div className="download-row">
+      <p>Unduh laporan lengkap dalam format Markdown</p>
+      <button type="button" className="download-button" onClick={handleDownload}>
         <DownloadIcon />
-        <span>Unduh</span>
+        Unduh Laporan
       </button>
-    </section>
+    </div>
   );
 }
-
-export default ReportDownload;

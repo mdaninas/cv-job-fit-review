@@ -1,0 +1,19 @@
+# Render Blueprint — deploys the FastAPI backend (free tier).
+# Docs: https://render.com/docs/blueprint-spec
+#
+# After the first deploy, set the ALLOWED_ORIGINS env var in the Render
+# dashboard to your Vercel URL, e.g. https://careerfit.vercel.app
+services:
+  - type: web
+    name: careerfit-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: ALLOWED_ORIGINS
+        sync: false  # set in dashboard after you know the Vercel URL

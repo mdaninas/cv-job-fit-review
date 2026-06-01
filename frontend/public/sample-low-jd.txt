@@ -1,0 +1,23 @@
+Data Engineer - Langit Analytics
+
+We are hiring a Data Engineer to build large-scale data pipelines and warehouses.
+
+Responsibilities:
+- Build ETL pipelines with Python and SQL.
+- Process large datasets with Apache Spark.
+- Orchestrate workflows with Apache Airflow.
+- Stream events with Kafka.
+- Model and store data in PostgreSQL.
+
+Required skills:
+- Python
+- SQL
+- Apache Spark
+- Apache Airflow
+- Kafka
+- PostgreSQL
+
+Nice to have:
+- Data Analysis
+- Excel
+- Communication

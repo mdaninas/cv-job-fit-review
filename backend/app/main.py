@@ -9,6 +9,7 @@ from .matcher import build_match_result
 from .pdf_parser import PDFParseError, extract_text_from_pdf
 from .pii_masker import mask_pii
 from .report_generator import build_learning_path, generate_markdown_report
+from .role_detector import detect_role
 from .skill_extractor import extract_skills, skill_names
 
 
@@ -34,6 +35,7 @@ class MatchScores(BaseModel):
 
 class AnalyzeResponse(BaseModel):
     filename: str
+    detected_role: str = Field("", description="Best-effort role title parsed from the job description.")
     masked_cv_preview: str
     pii_summary: Dict[str, int]
     cv_skills: List[Skill]
@@ -107,6 +109,7 @@ async def analyze_cv(
 
     return AnalyzeResponse(
         filename=cv_file.filename,
+        detected_role=detect_role(cleaned_job_description),
         masked_cv_preview=masked_cv_text[:MASKED_PREVIEW_LIMIT],
         pii_summary=pii_summary,
         cv_skills=cv_skills,
